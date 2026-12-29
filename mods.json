@@ -1,0 +1,18 @@
+{
+  "mods": [
+    {
+      "id": "shifts-npc-rework",
+      "name": "Shifts NPC Rework",
+      "version": "1.0.0",
+      "file": "shifts_npc_rework.zip",
+      "description": "NPC rework addon, btw shift is kay's (ksp's) old name, Developed with AI assistance."
+    },
+    {
+      "id": "smart-doors",
+      "name": "Smart Doors",
+      "version": "1.0.0",
+      "file": "smart_doors.zip",
+      "description": "Smart Doors addon, Developed with AI assistance."
+    }
+  ]
+}
